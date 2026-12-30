@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `3ef37591c6ef`. See the [current packaging](../README.md#packaging).
+
 # Maya Long Count Calendar packaging
 
 Version: `VERSION`. Package: `infiltrator-calendar-mayan`.
@@ -13,7 +15,6 @@ The native package has version `VERSION+native1`; the generic release uses `VERS
 The release workflow installs and tests the exact native `.run` on Ubuntu 24.04, qualifies the two uploaded artifacts, stages a draft release, verifies every remotely uploaded byte, and publishes that draft. Published releases are immutable; product changes require advancing `VERSION`. A rerun for a superseded main commit does not publish.
 
 Translations use the provider-owned gettext domain `infiltrator-calendar-mayan`. The package ships only its own messages in `/usr/share/locale/<language>/LC_MESSAGES/infiltrator-calendar-mayan.mo`; Common’s combined translation package is not required. The exact compiled catalogues are checked through the provider ABI before packaging.
-
 
 ## User-facing two-file contract
 

@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `3ef37591c6ef`. See the [current build and test](../README.md#build-and-test).
+
 # Maya Long Count Calendar — copy validation
 
 ## Completed checks
