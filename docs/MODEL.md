@@ -1,42 +1,9 @@
-# Maya Long Count Calendar — computational and historical model
+# Maya Long Count Calendar · model
 
-| Field | Value |
-| --- | --- |
-| Stable provider ID | `mayan` |
-| Resource kind | `calendar` |
-| Canonical compiled name | `Maya Long Count Calendar.so` |
-| Intended installation | `/System/Resources/Calendars/Maya Long Count Calendar.so` |
+[Complete reference](reference/README.md) · [Rebuild and test](reference/REBUILD.md) · [Coverage register](reference/COVERAGE.md)
 
-## Maintained model
+Maya inscriptions combine several cycles. The Long Count numbers elapsed days. The 260-day Tzolk’in pairs a number with a day name. The Haab’ has 18 named 20-day periods plus five days called Wayeb’. Combining the latter two creates the 18980-day Calendar Round. The same round label recurs, so a Long Count or other context is needed to date an inscription.
 
-Arithmetic Maya Long Count with GMT correlation 584283 and reversible pre-epoch day counts.
+Use the Goodman–Martínez–Thompson correlation 584283. Let N=J−584283. A k’in is a day. A uinal is 20 days, a tun 18 uinals, a k’atun 20 tuns and a b’ak’tun 20 k’atuns. Divide successively by 144000, 7200, 360 and 20 with nonnegative remainders. The fields store total tuns, uinal 0–17 and k’in 0–19. Invert with 584283+360Y+20M+D. Add periods in multiples of 20 and years in multiples of 360.
 
-## Historical scope / fidelity limitation
-
-**Implemented interpretation:** Maya Long Count.
-
-**Fidelity boundary:** Alternative scholarly correlations exist; GMT absolute correlation is a stated model choice.
-
-This is an account of the implemented model, not a claim that a particular mathematical projection was observed or officially used in every historical period. Where the source model uses approximations, retrospective continuation or external ICU/CLDR authorities, that distinction must remain explicit.
-
-## Observable behaviour
-
-The provider owns fields, localized formatting, period starts and navigation. Field extraction determines the supported date domain; every other operation must reject the same invalid input. Switching calendar presentation cannot rewrite canonical instants or event ordering.
-
-## Unsupported inputs and reproducibility
-
-Missing providers are unavailable; consumers must not substitute a different provider with a similar name. Malformed or out-of-range inputs must return an explicit failure without modifying outputs. Module metadata must convey its true ID and kind, independent of filename ordering.
-
-## Provenance
-
-The model and boundary above are documented from the current resource build map, Calendar model matrix and Common historical-fidelity audit. Independent qualification and unresolved limitations are now recorded in [the forensic audit](FORENSIC-AUDIT.md).
-
-- [Libraries/Common temporal sources](https://github.com/Infiltrator-Projects/Libraries/tree/main/resources/temporal)
-- [Current canonical build catalogue](https://github.com/Infiltrator-Projects/Libraries/blob/main/resources/temporal/Makefile)
-- [Calendar chronology and clock models](https://github.com/Infiltrator-Projects/Calendar/blob/main/docs/MODELS.md)
-- [Historical fidelity audit](https://github.com/Infiltrator-Projects/Libraries/blob/main/docs/TEMPORAL_HISTORICAL_FIDELITY.md)
-- [Temporal discovery and executable provider ABI](https://github.com/Infiltrator-Projects/Libraries/blob/main/docs/TEMPORAL_PROVIDERS.md)
-
-## Source copy status
-
-The model-specific implementation and required helpers are now copied into this repository. Its behaviour was compared with the original Common 1.19.78 provider; this adds copy-regression evidence, not a new independent historical audit. See [source provenance](../SOURCE.md) and [validation results](../VALIDATION-RESULTS.json). The original Common implementation remains in place.
+The Tzolk’in number is 1+((N+3) mod 13). Index the ordered day names by (N+19) mod 20. Let H=(N+348) mod 365. Use Haab’ name floor(H/20) and day H mod 20, retaining zero. The final name permits only 0–4. The Calendar Round is lcm(260,365).
