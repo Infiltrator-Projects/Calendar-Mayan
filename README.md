@@ -23,3 +23,7 @@ The portable resource is `build/Maya Long Count Calendar.so`. Use `make deb` in 
 ## Model boundary
 
 The correlation is a declared scholarly choice. A different correlation changes the alignment without changing the radices. Local Maya traditions and orthography vary. A day preceding a zero component must borrow through the correct mixed radix.
+
+## Installed files
+
+The portable and native packages install `/System/Libraries/Calendars/Maya Long Count.so` and `/System/Resources/Manuals/Calendars/Maya Long Count.pdf`. The package identifier remains `calendar-mayan`.
