@@ -7,8 +7,6 @@
   "history": "Long Count dates are valuable in interpreting Maya inscriptions across centuries. Tzolkin and Haab are other related but distinct Maya cycles.",
   "limits": "Alternative scholarly correlations alter the Gregorian correspondence without changing the internal positional arithmetic. This model does not certify every site or era's practices.",
   "sources": [
-    "Smithsonian National Museum of the American Indian: https://maya.nmai.si.edu/calendar/maya-calendar-converter",
-    "Published chronology study: https://pmc.ncbi.nlm.nih.gov/articles/PMC3623374/",
     "Code model: https://github.com/Infiltrator-Projects/Calendar-Mayan/blob/main/docs/MODEL.md"
   ]
 }

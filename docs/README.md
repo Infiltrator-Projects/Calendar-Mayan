@@ -1,6 +1,6 @@
 # Maya Long Count Calendar documentation
 
-[History and practice](HISTORY.md) begins on [page 13 of the manual](GUIDE.pdf#page=13). It includes a chronology, regional comparisons and an annotated bibliography.
+[History and practice](HISTORY.md) begins on [page 13 of the manual](GUIDE.pdf#page=13). It includes a chronology and regional comparisons.
 
 [Reference manual, reconstruction and verification (PDF)](GUIDE.pdf)
 

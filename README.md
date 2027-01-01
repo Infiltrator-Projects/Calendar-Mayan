@@ -2,9 +2,9 @@
 
 Maya inscriptions combine several cycles. The Long Count numbers elapsed days. The 260-day Tzolk’in pairs a number with a day name. The Haab’ has 18 named 20-day periods plus five days called Wayeb’. Combining the latter two creates the 18980-day Calendar Round. The same round label recurs, so a Long Count or other context is needed to date an inscription.
 
-The InfiltratorOS calendar resource `mayan` implements the rules in the [Maya Long Count Calendar manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure, tests and sources.
+The InfiltratorOS calendar resource `mayan` implements the rules in the [Maya Long Count Calendar manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure and tests.
 
-- [History, cultural use, regional variants and annotated sources](docs/HISTORY.md) · also in the [manual](docs/GUIDE.pdf#page=13) from page 13
+- [History, cultural use and regional variants](docs/HISTORY.md) · also in the [manual](docs/GUIDE.pdf#page=13) from page 13
 - [Source history](SOURCE.md)
 
 ## Build and verify
